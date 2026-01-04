@@ -284,9 +284,9 @@ up-info: ##@info Shows web interfaces during make up
 	@echo "----------------------------------"
 	@echo "> Web Interfaces"
 	@echo "----------------------------------"
-	@echo "> PEQ Editor  | http://${IP_ADDRESS}:8081"
-	@echo "> PhpMyAdmin  | http://${IP_ADDRESS}:8082"
-	@echo "> EQEmu Admin | http://${IP_ADDRESS}:3000"
+	@echo "> PEQ Editor          | http://${IP_ADDRESS}:8081"
+	@echo "> PhpMyAdmin          | http://${IP_ADDRESS}:8082"
+	@echo "> EQEmu Admin (spire) | http://${IP_ADDRESS}:3000"
 ifeq ("$(SPIRE_DEV)", "true")
 	@echo "----------------------------------"
 	@echo "> Spire Backend Development  | http://${IP_ADDRESS}:3010"
