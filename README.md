@@ -8,7 +8,7 @@ AkkStack is a simple Docker Compose environment that is augmented with developer
 
 You can have an entire server running within minutes, configured and ready to go for development or production use
 
-**The README for this project has gotten far too large, we have moved to a** [dedicated documentation space within the EverQuest Emulator Docs](https://github.com/EQEmu/eqemu-docs-v2/blob/main/docs/akk-stack/introduction.md)
+**The README for this project has gotten far too large, we have moved to a** [dedicated documentation space within the EverQuest Emulator Docs](https://docs.eqemu.dev/akk-stack/introduction/)
 
 </p>
 
